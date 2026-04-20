@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "128334140080",
+    "project_id": "firbaseproj1-66f9c",
+    "storage_bucket": "firbaseproj1-66f9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128334140080:android:546661f89eda46b0f8a175",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128334140080-fuij8gt1tpb0oha13avj02clsdkvd63o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDowApuqwZJj1J68Ikw5oiplq7vlKqd0j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128334140080-fuij8gt1tpb0oha13avj02clsdkvd63o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
